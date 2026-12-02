@@ -26,9 +26,9 @@
 The goal of this project is to assist individuals with upper limb disabilities through affordable and open-source technology.
 All mechanical, electronic, and software components are designed and built by the NOVA team.
 
-*سین‌اف‌ایکس* یک دست مصنوعی هوشمند است که با استفاده از سیگنال‌های عضلانی حرکت انگشتان را کنترل می‌کند.
-هدف این پروژه کمک به افراد دارای معلولیت اندام فوقانی از طریق فناوری مقرون‌به‌صرفه و متن‌باز است.
-تمامی بخش‌های مکانیک، الکترونیک و نرم‌افزار توسط تیم نوا طراحی و ساخته شده است.
+*سین‌اف‌ایکس* یک دست مصنوعی هست که با استفاده از سیگنال‌های عضلانی حرکت انگشتان را کنترل می‌کند.
+هدف این پروژه کمک به افراد دارای معلولیت اندام فوقانی هستند.
+تمامی بخش‌های مکانیک، الکترونیک و نرم‌افزار توسط تیم نوا طراحی و ساخته شده است (کل اعضای تیم نوا کلا یک نفر اوننم خودم)
 
 <p align="center">
   <img src="https://img.shields.io/badge/INPUT-EMG%20Sensors-blue?style=flat-square" alt="INPUT"/>
